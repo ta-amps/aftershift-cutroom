@@ -1,0 +1,93 @@
+{
+  "scene": "Switchyard",
+  "study_frames": {
+    "train": [
+      372,
+      4059,
+      8520,
+      11211
+    ],
+    "validation": [
+      554,
+      7132,
+      10988
+    ],
+    "test": [
+      904,
+      3748,
+      6413,
+      10504,
+      13120
+    ]
+  },
+  "changes": {
+    "msaa": {
+      "before": false,
+      "after": true
+    },
+    "mirror": {
+      "before": 0.25,
+      "after": 0.5
+    },
+    "exposure": {
+      "before": 1.09,
+      "after": 1.2831
+    },
+    "glow": {
+      "before": 1.04,
+      "after": 0.92
+    },
+    "lift": {
+      "before": 0.032,
+      "after": 0.26
+    },
+    "chroma": {
+      "before": 1.0,
+      "after": 1.04
+    },
+    "shoulder": {
+      "before": 0,
+      "after": 1.02
+    },
+    "diffuse": {
+      "before": false,
+      "after": true
+    },
+    "shutter": {
+      "before": 0,
+      "after": 0.15
+    },
+    "ribs": {
+      "before": 0,
+      "after": 2
+    },
+    "clearcoat": {
+      "before": false,
+      "after": true
+    },
+    "vapor": {
+      "before": 0,
+      "after": 1
+    },
+    "stripes": {
+      "before": false,
+      "after": true
+    },
+    "housings": {
+      "before": false,
+      "after": true
+    },
+    "icons": {
+      "before": 1,
+      "after": 2
+    },
+    "panels": {
+      "before": false,
+      "after": true
+    },
+    "forged": {
+      "before": false,
+      "after": true
+    }
+  }
+}

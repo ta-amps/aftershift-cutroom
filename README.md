@@ -38,3 +38,9 @@ console.log(b.pins, model.edl(data, b).slice(0, 180))
 Each scene in [scenes.json](scenes.json) contributes 300 observations, one every 48 frames. Each observation stores 16 numbers. The first half describes the accent color, brightness, detail and motion. The other eight describe spatial zones at a potential cut. The search weighs the quality of each window, both joins and the cost of repeating sources. The settings and catalog identity travel with the edit.
 
 [The regression suite](cut_test.cjs) checks deterministic replay, locks, rejected edits and the two extremes of the pacing control. A higher search score measures fit to the requested settings. Judging whether a cut plays well is still an editorial decision.
+
+## Portrait edits
+
+[Replay Cuts](portrait/README.md) uses Python and FFmpeg to build a 16-second comparison from two matched renders. Seven sections form a car replay with a close crop and a wider crop taken at the same instant. The two 24-second edits cover a narrated story and a landscape. An optional game capture samples an expert pilot at 24 fps.
+
+[Switchyard settings and prompt](portrait/SWITCHYARD.md) shows the 17 changes in the comparison, with matching stills and a downloadable JSON file. The road reflection buffer changes from 0.25 to 0.50 of the render width.
